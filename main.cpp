@@ -8,6 +8,11 @@ using namespace std;
 
 int main()
 {
+	string name;
+	printf("Who are you?\n");
+	cin >> name;
+	cout << "Hello, " << name << "!" << endl;
+
 	printf("Tossing a coin...\n");
 	TossGame::initRandomizer();
 
