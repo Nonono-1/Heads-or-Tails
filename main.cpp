@@ -28,6 +28,8 @@ int main()
 	}
 
 	printf("Heads: %d, Tails: %d\n", HeadsRounds, totalRounds-HeadsRounds);
+	if(HeadsRounds > totalRounds - HeadsRounds) cout << "You won!\n";
+	else cout << "You lost\n";
 
 	return EXIT_SUCCESS;
 }
